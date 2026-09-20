@@ -1,0 +1,11 @@
+.idea/*
+__pycache__/
+.DS_Store
+data/
+figs/
+.venv/
+logs/
+*.swp
+*.swo
+logs/
+pyrightconfig.json

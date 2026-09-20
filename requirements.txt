@@ -1,0 +1,9 @@
+# RBDA runtime dependencies. Python 3.10 or later.
+# The runs of the paper were made on Google Colab CPU runtimes; the exact package versions
+# installed there were not recorded, so the bounds below are the ones the code relies on.
+torch>=2.0
+geoopt>=0.5          # Riemannian manifold objects; SymmetricPositiveDefinite needs 0.4.0 or later
+numpy>=1.24          # used by Exp1 for the reference solution and the condition numbers
+matplotlib>=3.5      # experiment plotting (script mode saves to figs/, notebook renders inline)
+torchvision>=0.15    # Section 5.3 and Section 5.4 draw the MNIST-family datasets
+certifi              # CA chain for the dataset download when the system Python lacks one
